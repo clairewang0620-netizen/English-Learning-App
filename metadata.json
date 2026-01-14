@@ -1,0 +1,7 @@
+{
+  "name": "Apex English - Professional Learning Suite",
+  "description": "A high-performance English learning web application featuring structured vocabulary groups, interactive dictation, and curated foreign article reading for advanced learners.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
